@@ -509,7 +509,7 @@ h2.section-title span {
   justify-content: center;
   gap: 8px;
   width: 100%;
-  padding: 10px;
+  padding: 10px 14px;
   background: rgba(255, 42, 64, 0.08);
   border: 1px solid rgba(255, 42, 64, 0.3);
   border-radius: 8px;
@@ -524,6 +524,27 @@ h2.section-title span {
   background: var(--primary);
   border-color: var(--primary);
   box-shadow: 0 4px 15px var(--primary-glow);
+}
+
+.project-actions {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.project-actions .btn-view-repo {
+  flex: 1;
+}
+
+.btn-view-live {
+  background: rgba(255, 42, 64, 0.2);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.btn-view-live:hover {
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
 }
 
 .github-cta-banner {
